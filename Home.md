@@ -1,6 +1,6 @@
 # Sign-up Open Weather Map api key
 
-* After installation of the application version 1.8.6 weather will not update as weather api key is disabled by default. This is because API limitation
+* After installation of the application version 1.9.0 weather will not update as weather api key is disabled by default. This is because API limitation
 * This release 1.8.6 require weather key to be added.
 * You can get the new api key via sign up.
 ##  Steps
